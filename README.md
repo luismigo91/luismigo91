@@ -60,15 +60,6 @@ Exploración técnica         →  lenguajes y herramientas en estado temprano, 
 
 ---
 
-### GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luismigo91&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luismigo91&layout=compact&theme=default&hide_border=true" height="160" />
-</p>
-
----
-
 <p align="center">
   <a href="https://luismi.dev">🌐 luismi.dev</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/lmgilolivert">💼 LinkedIn</a>
